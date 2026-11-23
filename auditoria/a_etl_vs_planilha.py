@@ -10,7 +10,7 @@ XLSX = sys.argv[1]
 DADOS = sys.argv[2]
 
 TIPOS = ["Grandes e Médias", "Governadores", "Migrado Novo PAC"]
-SIT_ETAPA = {"Contratada": "contratado", "Contratação parcial": "contratado",
+SIT_ETAPA_BASE = {"Contratada": "contratado", "Contratação parcial": "contratado",
              "Em licitação": "contratado", "Em andamento": "contratado",
              "Concluído": "contratado", "Em ação preparatória": "aContratar",
              "Desistência": "desistencia", "Cancelada": "desistencia",
@@ -20,6 +20,9 @@ IND = {"corredorKm": 13, "trilhosKm": 14, "viarioKm": 15, "cicloKm": 16,
        "estacoes": 17, "terminais": 18, "viadutos": 19, "passarelas": 20,
        "pontes": 21, "abrigos": 22, "outrasOAE": 23, "veiculos": 24,
        "its": 25, "cco": 26, "patios": 27, "projetos": 28, "extProjetadaKm": 29}
+
+SIT_ETAPA = {k.lower(): v for k, v in SIT_ETAPA_BASE.items()}
+CANON = {k.lower(): k for k in SIT_ETAPA_BASE}
 
 def txt(v):
     if v is None: return None
@@ -103,6 +106,8 @@ for l in range(3, base.max_row + 1):
             # ("Natal, Rio Grande do Norte" -> "Natal"), senão a mesma cidade
             # conta duas vezes. A auditoria aplica a mesma regra ao esperado.
             esperado = sem_estado(esperado, txt(base.cell(l, C["uf"]).value))
+        if campo == "situacao" and esperado:
+            esperado = CANON.get(esperado.lower(), esperado)   # caixa não importa
         if campo == "empreendimento":
             # Complemento definido pela SEMOB (16/10/2026), aplicado pelo ETL.
             esperado = esperado + COMPLEMENTOS.get(esperado, "")
@@ -114,7 +119,7 @@ for l in range(3, base.max_row + 1):
               f"linha {l}: {campo} planilha={esperado} json={r[campo]}")
     check(r["noEscopo"] == (tipo in TIPOS), f"linha {l}: noEscopo incoerente")
     sit = txt(base.cell(l, C["situacao"]).value)
-    check(r["etapa"] == SIT_ETAPA.get(sit), f"linha {l}: etapa de {sit!r}")
+    check(r["etapa"] == SIT_ETAPA.get((sit or "").lower()), f"linha {l}: etapa de {sit!r}")
     check(r["migrado"] == (tipo == "Migrado Novo PAC"), f"linha {l}: migrado")
     # km/unidades derivam de Quantidade + Unidade de Medida
     unid = (txt(base.cell(l, C["unid"]).value) or "").lower()
@@ -141,9 +146,56 @@ for _l in range(6, ws.max_row + 2):
         break
 ancoras = {r["id"]: r for r in pacote["registros"] if r.get("entregas")}
 linhas_aba = 0
+reivindicados = set()
+DESLOC = 0
+
+def _n(x):
+    return re.sub(r"\s+", " ", unicodedata.normalize("NFKD", str(x or "")).encode("ascii", "ignore").decode().lower()).strip()
+
+def _casa_ind(i, uf, nome):
+    r = regs.get(i)
+    if not r: return False
+    a, b = _n(r.get("empreendimento")), _n(nome)
+    m = min(len(a), len(b))
+    return _n(r.get("uf")) == _n(uf) and ((m >= 20 and a[:m] == b[:m]) or (a == b and a))
+
+def _deslocamento_global():
+    cont = {}
+    for l in range(6, FIM_IND):
+        ids = [int(n) for n in re.findall(r"\d+", str(ws.cell(l, 3).value or ""))]
+        if len(ids) != 1 or _casa_ind(ids[0], ws.cell(l, 4).value, ws.cell(l, COL_EMP_IND).value): continue
+        uf, nome = ws.cell(l, 4).value, ws.cell(l, COL_EMP_IND).value
+        for d in range(1, 16):
+            if _casa_ind(ids[0] + d, uf, nome):
+                cont[d] = cont.get(d, 0) + 1; break
+    return max(cont, key=cont.get) if cont else 0
+
+def religar_independente(l, ids):
+    """Reconstrói o vínculo de uma linha da aba SEM confiar na coluna 'Linha(s)',
+    que não acompanha linhas inseridas na BASEDEDADOS: usa UF + nome."""
+    uf, nome = ws.cell(l, 4).value, ws.cell(l, COL_EMP_IND).value
+    if len(ids) == 1:
+        if _casa_ind(ids[0], uf, nome): return ids
+        if DESLOC and _casa_ind(ids[0] + DESLOC, uf, nome): return [ids[0] + DESLOC]
+        achados = [i for i in regs if _casa_ind(i, uf, nome) and _n(regs[i].get("empreendimento")) == _n(nome)]
+        return achados if len(achados) == 1 else ids
+    out = []
+    for i in ids:
+        if i in regs and _n(regs[i].get("uf")) == _n(uf):
+            out.append(i); continue
+        novo = i + DESLOC if (DESLOC and i + DESLOC in regs and _n(regs[i + DESLOC].get("uf")) == _n(uf)) else i
+        out.append(novo)
+    return out
+DESLOC = _deslocamento_global()
 for l in range(6, FIM_IND):
     ids = [int(n) for n in re.findall(r"\d+", str(ws.cell(l, 3).value or ""))]
     if not ids: continue
+    ids = religar_independente(l, ids)
+    if any(i in reivindicados for i in ids):
+        avisos.append(f"aba Indicadores linha {l}: duplicada — o empreendimento já consta em linha anterior "
+                      f"da aba (vínculo {ids}); o ETL usa a primeira")
+        continue
+    reivindicados.update(ids)
     linhas_aba += 1
     anc = [i for i in ids if i in ancoras]
     check(len(anc) == 1,

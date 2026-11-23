@@ -299,6 +299,9 @@ def normalizar(texto):
     return re.sub(r"\s+", " ", t).strip().lower()
 
 
+SITUACAO_CANONICA = {normalizar(k): k for k in SITUACAO_PARA_ETAPA}
+
+
 def texto(valor):
     """Limpa strings da planilha (espaços supérfluos, zero-width, vazios)."""
     if valor is None:
@@ -427,6 +430,8 @@ def ler_registros(caminho):
             continue  # linha vazia / rodapé
 
         situacao = texto(celula(r, "situacao"))
+        # Maiúsculas/minúsculas não importam ("Desistência da habilitação" = "... Habilitação").
+        situacao = SITUACAO_CANONICA.get(normalizar(situacao), situacao)
         etapa = SITUACAO_PARA_ETAPA.get(situacao)
 
         unid = (texto(celula(r, "unid")) or "").lower()
@@ -536,6 +541,60 @@ def _escolher_ancora(candidatos, modalidade):
                                     r["valorContratado"], r["apoio"]))
 
 
+def _casa(reg, uf, nome):
+    """O registro da BASEDEDADOS corresponde ao empreendimento da aba (UF e nome)?
+    O nome é comparado pelo trecho comum mais curto (mín. 20 caracteres), para
+    distinguir, por exemplo, 'Eixo Sul' de 'Eixo Oeste'."""
+    if not uf or not nome:
+        return True
+    a, b = normalizar(reg["empreendimento"]), normalizar(nome)
+    m = min(len(a), len(b))
+    return normalizar(reg["uf"]) == normalizar(uf) and m >= 20 and a[:m] == b[:m]
+
+
+def _mesma_uf(reg, uf):
+    return not uf or normalizar(reg["uf"]) == normalizar(uf)
+
+
+def _deslocamento(linhas_base, uf, nome, por_id):
+    """Para um vínculo de UMA linha que não casa, devolve o deslocamento (±15) que
+    faz o registro da BASEDEDADOS casar com o empreendimento, ou None."""
+    for d in sorted(range(-15, 16), key=abs):
+        if d and all(n + d in por_id and _casa(por_id[n + d], uf, nome) for n in linhas_base):
+            return d
+    return None
+
+
+def _religar(linhas_base, uf, nome, por_id, corte, desloc):
+    """Confere se as linhas citadas na aba de indicadores ainda apontam para o
+    empreendimento certo. Quando linhas são inseridas na BASEDEDADOS e a coluna
+    de vínculo não acompanha, os números cairiam no projeto errado.
+      - vínculo de uma linha que não casa: procura o deslocamento que casa
+        (UF + nome), ou o registro de mesmo nome e UF, se único;
+      - vínculo de várias linhas: as linhas a partir de `corte` que não batem
+        com a UF recebem o deslocamento `desloc` detectado na planilha.
+    Devolve (linhas, corrigido)."""
+    if len(linhas_base) == 1:
+        n = linhas_base[0]
+        if n in por_id and _casa(por_id[n], uf, nome):
+            return linhas_base, False
+        d = _deslocamento(linhas_base, uf, nome, por_id)
+        if d:
+            return [n + d], True
+        alvo = normalizar(nome)
+        achados = [r["id"] for r in por_id.values()
+                   if normalizar(r["uf"]) == normalizar(uf) and normalizar(r["empreendimento"]) == alvo]
+        return (achados, True) if len(achados) == 1 else (linhas_base, False)
+    novas = []
+    for n in linhas_base:
+        if desloc and corte and n >= corte and (n not in por_id or not _mesma_uf(por_id[n], uf)) \
+                and n + desloc in por_id and _mesma_uf(por_id[n + desloc], uf):
+            novas.append(n + desloc)
+        else:
+            novas.append(n)
+    return novas, novas != linhas_base
+
+
 def anexar_entregas(wb, registros):
     """Lê a aba 'Indicadores de Obra' e grava as quantidades em `entregas`
     de UM registro por empreendimento (o 'âncora'). Devolve metadados."""
@@ -567,6 +626,23 @@ def anexar_entregas(wb, registros):
         log("aviso", f"Coluna '{TITULO_TIPOLOGIA}' ausente — será usada a "
                      f"classificação de reserva (modo/categoria).")
     por_id = {r["id"]: r for r in registros}
+    col_nome = next((c for t, c in titulos.items() if t.startswith("empreendimento")), None)
+    religados = []
+    # Pré-passo: detecta o deslocamento que a inserção de linhas na BASEDEDADOS
+    # provocou (vínculos de uma linha que só casam deslocados).
+    _desl = {}
+    for _l in range(LINHA_PRIMEIRO_DADO_IND, ws.max_row + 1):
+        _ls = _linhas_da_base(ws.cell(_l, base["linhas"]).value)
+        if len(_ls) != 1 or not col("UF") or not col_nome:
+            continue
+        _uf, _nm = texto(ws.cell(_l, col("UF")).value), texto(ws.cell(_l, col_nome).value)
+        if _ls[0] in por_id and _casa(por_id[_ls[0]], _uf, _nm):
+            continue
+        _d = _deslocamento(_ls, _uf, _nm, por_id)
+        if _d:
+            _desl.setdefault(_d, []).append(_ls[0])
+    _D = max(_desl, key=lambda k: len(_desl[k])) if _desl else 0
+    _corte = min(_desl[_D]) if _D else 0
     ancoras, vistos = [], set()
     status = {}
     problemas = []
@@ -579,6 +655,15 @@ def anexar_entregas(wb, registros):
         linhas_base = _linhas_da_base(ws.cell(linha, base["linhas"]).value)
         if not linhas_base:
             continue
+        _uf_i = texto(ws.cell(linha, col("UF")).value) if col("UF") else None
+        _nome_i = texto(ws.cell(linha, col_nome).value) if col_nome else None
+        _orig = linhas_base
+        linhas_base, _corrigido = _religar(linhas_base, _uf_i, _nome_i, por_id, _corte, _D)
+        if _corrigido:
+            religados.append({"linhaIndicadores": linha, "uf": _uf_i, "empreendimento": _nome_i,
+                              "vinculoNaPlanilha": _orig, "vinculoCorreto": linhas_base})
+        elif len(linhas_base) == 1 and not all(n in por_id and _casa(por_id[n], _uf_i, _nome_i) for n in linhas_base):
+            problemas.append(f"linha {linha}: vínculo {linhas_base} não casa com UF/nome do empreendimento")
 
         candidatos = [por_id[n] for n in linhas_base if n in por_id]
         if not candidatos:
@@ -618,6 +703,9 @@ def anexar_entregas(wb, registros):
 
     for p in problemas:
         log("aviso", p)
+    if religados:
+        log("aviso", f"{len(religados)} empreendimento(s) com o vínculo da coluna 'Linha(s) na BASEDEDADOS' "
+                     f"desatualizado na planilha; religados pelo ETL (UF + nome do empreendimento).")
 
     totais = {k: round(sum(a["entregas"][k] for a in ancoras), 2)
               for k in IND_COLUNAS_VALOR.keys() | {"oae"}}
@@ -628,6 +716,7 @@ def anexar_entregas(wb, registros):
         "aba": ABA_INDICADORES,
         "empreendimentos": len(ancoras),
         "situacaoLevantamento": status,
+        "vinculosReligados": religados,
         "totais": totais,
         "dicionario": [
             {"chave": c, "rotulo": r, "unidade": u, "grupo": g}

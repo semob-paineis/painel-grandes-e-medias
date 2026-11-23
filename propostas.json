@@ -1,9 +1,9 @@
 {
  "meta": {
-  "dataAtualizacao": "23/10/2026",
-  "geradoEm": "2026-10-23T15:53:25-03:00",
-  "origem": "novo_22102026.xlsx",
-  "total": 141,
+  "dataAtualizacao": "23/11/2026",
+  "geradoEm": "2026-11-23T15:17:46-03:00",
+  "origem": "novo_23102026.xlsx",
+  "total": 142,
   "colunas": [
    {
     "chave": "grupo",
@@ -104,14 +104,14 @@
   "resumo": [
    {
     "grupo": "Contratados",
-    "quantidade": 122,
-    "apoio": 19432689255.39,
-    "contratado": 18102931388.93
+    "quantidade": 123,
+    "apoio": 19527995516.63,
+    "contratado": 18198237650.17
    },
    {
     "grupo": "A contratar",
     "quantidade": 12,
-    "apoio": 8321121473.08,
+    "apoio": 8307711347.84,
     "contratado": 0.0
    },
    {
@@ -329,8 +329,8 @@
    "valorContratado": 50000000.0,
    "migrado": false,
    "pctMigrado": null,
-   "situacao": "Contratada",
-   "situacaoExecucao": "Em licitação/Edital publicado",
+   "situacao": "Em licitação",
+   "situacaoExecucao": "Em licitação",
    "grupo": "Contratados"
   },
   {
@@ -555,7 +555,7 @@
    "migrado": false,
    "pctMigrado": null,
    "situacao": "Contratada",
-   "situacaoExecucao": "Em licitação/Edital publicado",
+   "situacaoExecucao": "Em licitação/VRPL emitida",
    "grupo": "Contratados"
   },
   {
@@ -645,7 +645,7 @@
    "migrado": false,
    "pctMigrado": null,
    "situacao": "Contratada",
-   "situacaoExecucao": "Em licitação/Suspensiva retirada",
+   "situacaoExecucao": "Em licitação/Edital publicado",
    "grupo": "Contratados"
   },
   {
@@ -690,7 +690,7 @@
    "migrado": false,
    "pctMigrado": null,
    "situacao": "Contratada",
-   "situacaoExecucao": "Em licitação/Edital publicado",
+   "situacaoExecucao": "Em execução",
    "grupo": "Contratados"
   },
   {
@@ -825,7 +825,7 @@
    "migrado": false,
    "pctMigrado": null,
    "situacao": "Contratada",
-   "situacaoExecucao": "Em licitação/Suspensiva retirada",
+   "situacaoExecucao": "Em licitação/Edital publicado",
    "grupo": "Contratados"
   },
   {
@@ -1049,8 +1049,8 @@
    "valorContratado": 30000000.0,
    "migrado": false,
    "pctMigrado": null,
-   "situacao": "Contratada",
-   "situacaoExecucao": "Em execução",
+   "situacao": "Concluído",
+   "situacaoExecucao": "Concluído",
    "grupo": "Contratados"
   },
   {
@@ -1125,7 +1125,7 @@
    "migrado": false,
    "pctMigrado": null,
    "situacao": "Contratada",
-   "situacaoExecucao": "Em licitação/VRPL Emitido",
+   "situacaoExecucao": "Em execução",
    "grupo": "Contratados"
   },
   {
@@ -1379,8 +1379,8 @@
    "valorContratado": 0.0,
    "migrado": false,
    "pctMigrado": null,
-   "situacao": "Desistência",
-   "situacaoExecucao": "Desistência",
+   "situacao": "Cancelada",
+   "situacaoExecucao": "Cancelada",
    "grupo": "Desistências"
   },
   {
@@ -1466,12 +1466,12 @@
    "proponente": "Prefeitura de Joinville",
    "empreendimento": "Faixa exclusiva - Binário Rua Monsenhor Gercino e Rua Florianópolis",
    "apoio": 95306261.24,
-   "valorContratado": 0.0,
+   "valorContratado": 95306261.24,
    "migrado": false,
    "pctMigrado": null,
-   "situacao": "Em ação preparatória",
-   "situacaoExecucao": "Em contratação",
-   "grupo": "A contratar"
+   "situacao": "Contratada",
+   "situacaoExecucao": "Em resolutiva",
+   "grupo": "Contratados"
   },
   {
    "classificacao": "Selecionada",
@@ -1577,6 +1577,21 @@
    "situacao": "Contratada",
    "situacaoExecucao": "Em execução",
    "grupo": "Contratados"
+  },
+  {
+   "classificacao": "Selecionada",
+   "tipo": "Grandes e Médias",
+   "uf": "SP",
+   "municipio": "São Paulo",
+   "proponente": "Concessionária Terminais Bloco Leste SPE AS",
+   "empreendimento": "Terminais Bloco Leste SP: Requalificação de 13 terminais e 6 estações do Corredor Expresso Tiradentes",
+   "apoio": 81896136.0,
+   "valorContratado": 0.0,
+   "migrado": false,
+   "pctMigrado": null,
+   "situacao": "Em ação preparatória",
+   "situacaoExecucao": "Em contratação",
+   "grupo": "A contratar"
   },
   {
    "classificacao": "Selecionada",
@@ -2199,7 +2214,7 @@
    "uf": "SP",
    "municipio": "Guarulhos",
    "proponente": "Prefeitura de Guarulhos",
-   "empreendimento": "Programa de Mobilidade Urbana de Guarulhos",
+   "empreendimento": "Programa de Mobilidade Urbana de Guarulhos / CGPAC: Corredores de ônibus",
    "apoio": 92916069.04,
    "valorContratado": 26638282.43,
    "migrado": true,
