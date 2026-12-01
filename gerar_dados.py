@@ -576,7 +576,7 @@ def _religar(linhas_base, uf, nome, por_id, corte, desloc):
     Devolve (linhas, corrigido)."""
     if len(linhas_base) == 1:
         n = linhas_base[0]
-        if n in por_id and _casa(por_id[n], uf, nome):
+        if n in por_id and (_casa(por_id[n], uf, nome) or (_mesma_uf(por_id[n], uf) and normalizar(por_id[n]["empreendimento"]) == normalizar(nome))):
             return linhas_base, False
         d = _deslocamento(linhas_base, uf, nome, por_id)
         if d:
@@ -584,7 +584,7 @@ def _religar(linhas_base, uf, nome, por_id, corte, desloc):
         alvo = normalizar(nome)
         achados = [r["id"] for r in por_id.values()
                    if normalizar(r["uf"]) == normalizar(uf) and normalizar(r["empreendimento"]) == alvo]
-        return (achados, True) if len(achados) == 1 else (linhas_base, False)
+        return (achados, achados != linhas_base) if len(achados) == 1 else (linhas_base, False)
     novas = []
     for n in linhas_base:
         if desloc and corte and n >= corte and (n not in por_id or not _mesma_uf(por_id[n], uf)) \
