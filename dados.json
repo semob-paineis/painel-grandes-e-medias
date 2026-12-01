@@ -1,8 +1,8 @@
 {
  "meta": {
   "dataAtualizacao": "01/12/2026",
-  "geradoEm": "2026-12-01T10:14:04-03:00",
-  "origem": "projeto_grandes_e_medias_INDICADORES_01122026.xlsx",
+  "geradoEm": "2026-12-01T10:32:32-03:00",
+  "origem": "projeto_grandes_e_medias_INDICADORES_01122026_FINAL.xlsx",
   "escopo": {
    "tiposNoEscopo": [
     "Grandes e Médias",
@@ -122,24 +122,24 @@
    },
    "vinculosReligados": [],
    "totais": {
-    "corredorKm": 931.12,
-    "terminais": 128.0,
-    "pontes": 17.0,
-    "cco": 12.0,
     "extProjetadaKm": 325.58,
+    "veiculos": 60.0,
     "its": 230.0,
-    "projetos": 41.0,
-    "cicloKm": 241.61,
-    "patios": 2.0,
+    "cco": 12.0,
+    "oae": 143.0,
+    "pontes": 17.0,
+    "outrasOAE": 89.0,
     "viarioKm": 11.1,
     "abrigos": 2501.0,
-    "veiculos": 60.0,
+    "cicloKm": 241.61,
     "estacoes": 383.0,
-    "outrasOAE": 89.0,
-    "trilhosKm": 179.03,
-    "oae": 143.0,
+    "viadutos": 37.0,
     "passarelas": 57.0,
-    "viadutos": 37.0
+    "projetos": 41.0,
+    "patios": 2.0,
+    "terminais": 128.0,
+    "corredorKm": 931.12,
+    "trilhosKm": 179.03
    },
    "dicionario": [
     {

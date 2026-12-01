@@ -549,7 +549,7 @@ def _casa(reg, uf, nome):
         return True
     a, b = normalizar(reg["empreendimento"]), normalizar(nome)
     m = min(len(a), len(b))
-    return normalizar(reg["uf"]) == normalizar(uf) and m >= 20 and a[:m] == b[:m]
+    return normalizar(reg["uf"]) == normalizar(uf) and ((m >= 20 and a[:m] == b[:m]) or (a == b))
 
 
 def _mesma_uf(reg, uf):
