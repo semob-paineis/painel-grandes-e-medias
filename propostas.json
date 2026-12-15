@@ -1,8 +1,8 @@
 {
  "meta": {
-  "dataAtualizacao": "01/12/2026",
-  "geradoEm": "2026-12-01T10:14:12-03:00",
-  "origem": "projeto_grandes_e_medias_INDICADORES_01122026.xlsx",
+  "dataAtualizacao": "15/12/2026",
+  "geradoEm": "2026-12-15T11:16:41-03:00",
+  "origem": "novo.xlsx",
   "total": 142,
   "colunas": [
    {
@@ -1725,7 +1725,7 @@
    "migrado": true,
    "pctMigrado": 0.2421,
    "situacao": "Contratada",
-   "situacaoExecucao": "Em execução",
+   "situacaoExecucao": "Concluído",
    "grupo": "Contratados"
   },
   {
@@ -2220,7 +2220,7 @@
    "migrado": true,
    "pctMigrado": 0.2867,
    "situacao": "Contratada",
-   "situacaoExecucao": "Em execução",
+   "situacaoExecucao": "Concluído com redução de meta",
    "grupo": "Contratados"
   },
   {
