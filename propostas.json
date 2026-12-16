@@ -1,8 +1,8 @@
 {
  "meta": {
-  "dataAtualizacao": "15/12/2026",
-  "geradoEm": "2026-12-15T11:16:41-03:00",
-  "origem": "novo.xlsx",
+  "dataAtualizacao": "16/12/2026",
+  "geradoEm": "2026-12-16T16:28:41-03:00",
+  "origem": "projeto_grandes_e_medias_INDICADORES_16122026.xlsx",
   "total": 142,
   "colunas": [
    {
@@ -104,14 +104,14 @@
   "resumo": [
    {
     "grupo": "Contratados",
-    "quantidade": 123,
-    "apoio": 19527995516.63,
-    "contratado": 18198237650.17
+    "quantidade": 124,
+    "apoio": 20952995516.63,
+    "contratado": 19623237650.17
    },
    {
     "grupo": "A contratar",
-    "quantidade": 12,
-    "apoio": 8307711347.84,
+    "quantidade": 11,
+    "apoio": 6882711347.84,
     "contratado": 0.0
    },
    {
@@ -555,7 +555,7 @@
    "migrado": false,
    "pctMigrado": null,
    "situacao": "Contratada",
-   "situacaoExecucao": "Em licitação/VRPL emitida",
+   "situacaoExecucao": "Em execução",
    "grupo": "Contratados"
   },
   {
@@ -915,7 +915,7 @@
    "migrado": false,
    "pctMigrado": null,
    "situacao": "Contratada",
-   "situacaoExecucao": "Em licitação/Suspensiva retirada",
+   "situacaoExecucao": "Em licitação/Edital publicado",
    "grupo": "Contratados"
   },
   {
@@ -960,7 +960,7 @@
    "migrado": false,
    "pctMigrado": null,
    "situacao": "Contratada",
-   "situacaoExecucao": "Em licitação/Suspensiva retirada",
+   "situacaoExecucao": "Em licitação/Edital publicado",
    "grupo": "Contratados"
   },
   {
@@ -1049,8 +1049,8 @@
    "valorContratado": 30000000.0,
    "migrado": false,
    "pctMigrado": null,
-   "situacao": "Concluído",
-   "situacaoExecucao": "Concluído",
+   "situacao": "Contratada",
+   "situacaoExecucao": "Em execução",
    "grupo": "Contratados"
   },
   {
@@ -1155,7 +1155,7 @@
    "migrado": false,
    "pctMigrado": null,
    "situacao": "Contratada",
-   "situacaoExecucao": "Em licitação/VRPL Emitido",
+   "situacaoExecucao": "Em licitação/VRPL Emitida",
    "grupo": "Contratados"
   },
   {
@@ -1511,12 +1511,12 @@
    "proponente": "Concessionária TIC Trens",
    "empreendimento": "Requalificação da Linha 7 Rubi no escopo da PPP do Trem Intercidades",
    "apoio": 1425000000.0,
-   "valorContratado": 0.0,
+   "valorContratado": 1425000000.0,
    "migrado": false,
    "pctMigrado": null,
-   "situacao": "Em ação preparatória",
-   "situacaoExecucao": "Em contratação",
-   "grupo": "A contratar"
+   "situacao": "Contratada",
+   "situacaoExecucao": "Não iniciada",
+   "grupo": "Contratados"
   },
   {
    "classificacao": "Selecionada",
@@ -1694,7 +1694,7 @@
    "valorContratado": 466360052.0,
    "migrado": true,
    "pctMigrado": 0.4697,
-   "situacao": "Contratada",
+   "situacao": "Concluído",
    "situacaoExecucao": "Concluído",
    "grupo": "Contratados"
   },
@@ -1709,7 +1709,7 @@
    "valorContratado": 27373474.76,
    "migrado": true,
    "pctMigrado": 0.2183,
-   "situacao": "Contratada",
+   "situacao": "Concluído",
    "situacaoExecucao": "Concluído",
    "grupo": "Contratados"
   },
@@ -1724,7 +1724,7 @@
    "valorContratado": 88319886.1,
    "migrado": true,
    "pctMigrado": 0.2421,
-   "situacao": "Contratada",
+   "situacao": "Concluído",
    "situacaoExecucao": "Concluído",
    "grupo": "Contratados"
   },
@@ -1874,7 +1874,7 @@
    "valorContratado": 7337569.76,
    "migrado": true,
    "pctMigrado": 0.0524,
-   "situacao": "Contratada",
+   "situacao": "Concluído",
    "situacaoExecucao": "Concluído",
    "grupo": "Contratados"
   },
@@ -1889,7 +1889,7 @@
    "valorContratado": 25377001.6,
    "migrado": true,
    "pctMigrado": 0.2372,
-   "situacao": "Contratada",
+   "situacao": "Concluído",
    "situacaoExecucao": "Concluído",
    "grupo": "Contratados"
   },
@@ -1904,7 +1904,7 @@
    "valorContratado": 34516030.0,
    "migrado": true,
    "pctMigrado": 0.0315,
-   "situacao": "Contratada",
+   "situacao": "Concluído",
    "situacaoExecucao": "Concluído",
    "grupo": "Contratados"
   },
@@ -1919,7 +1919,7 @@
    "valorContratado": 8410532.74,
    "migrado": true,
    "pctMigrado": 0.1361,
-   "situacao": "Contratada",
+   "situacao": "Concluído",
    "situacaoExecucao": "Concluído",
    "grupo": "Contratados"
   },
@@ -1934,7 +1934,7 @@
    "valorContratado": 18971248.27,
    "migrado": true,
    "pctMigrado": 0.1763,
-   "situacao": "Contratada",
+   "situacao": "Concluído",
    "situacaoExecucao": "Concluído",
    "grupo": "Contratados"
   },
@@ -1949,7 +1949,7 @@
    "valorContratado": 0.0,
    "migrado": true,
    "pctMigrado": 0.0,
-   "situacao": "Contratada",
+   "situacao": "Concluído",
    "situacaoExecucao": "Concluído",
    "grupo": "Contratados"
   },
@@ -1964,7 +1964,7 @@
    "valorContratado": 27643641.0,
    "migrado": true,
    "pctMigrado": 0.2173,
-   "situacao": "Contratada",
+   "situacao": "Concluído",
    "situacaoExecucao": "Concluído",
    "grupo": "Contratados"
   },
@@ -1979,7 +1979,7 @@
    "valorContratado": 9778237.91,
    "migrado": true,
    "pctMigrado": 0.0496,
-   "situacao": "Contratada",
+   "situacao": "Concluído",
    "situacaoExecucao": "Concluído",
    "grupo": "Contratados"
   },
@@ -1994,7 +1994,7 @@
    "valorContratado": 29864823.15,
    "migrado": true,
    "pctMigrado": 0.181,
-   "situacao": "Contratada",
+   "situacao": "Concluído",
    "situacaoExecucao": "Concluído",
    "grupo": "Contratados"
   },
@@ -2024,7 +2024,7 @@
    "valorContratado": 57134802.43,
    "migrado": true,
    "pctMigrado": 0.1904,
-   "situacao": "Contratada",
+   "situacao": "Concluído",
    "situacaoExecucao": "Concluído",
    "grupo": "Contratados"
   },
@@ -2039,7 +2039,7 @@
    "valorContratado": 195289044.61,
    "migrado": true,
    "pctMigrado": 0.2441,
-   "situacao": "Contratada",
+   "situacao": "Concluído",
    "situacaoExecucao": "Concluído",
    "grupo": "Contratados"
   },
@@ -2099,7 +2099,7 @@
    "valorContratado": 67158258.33,
    "migrado": true,
    "pctMigrado": 0.1679,
-   "situacao": "Contratada",
+   "situacao": "Concluído",
    "situacaoExecucao": "Concluído",
    "grupo": "Contratados"
   },
@@ -2144,7 +2144,7 @@
    "valorContratado": 113197222.0,
    "migrado": true,
    "pctMigrado": 0.5265,
-   "situacao": "Contratada",
+   "situacao": "Concluído",
    "situacaoExecucao": "Concluído com redução de meta",
    "grupo": "Contratados"
   },
@@ -2219,7 +2219,7 @@
    "valorContratado": 26638282.43,
    "migrado": true,
    "pctMigrado": 0.2867,
-   "situacao": "Contratada",
+   "situacao": "Concluído",
    "situacaoExecucao": "Concluído com redução de meta",
    "grupo": "Contratados"
   },
