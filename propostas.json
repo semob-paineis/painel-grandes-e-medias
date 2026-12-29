@@ -1,9 +1,9 @@
 {
  "meta": {
-  "dataAtualizacao": "16/12/2026",
-  "geradoEm": "2026-12-16T16:28:41-03:00",
-  "origem": "projeto_grandes_e_medias_INDICADORES_16122026.xlsx",
-  "total": 142,
+  "dataAtualizacao": "29/12/2026",
+  "geradoEm": "2026-12-29T09:23:17-03:00",
+  "origem": "projeto_grandes_e_medias_INDICADORES_29122026.xlsx",
+  "total": 144,
   "colunas": [
    {
     "chave": "grupo",
@@ -110,8 +110,8 @@
    },
    {
     "grupo": "A contratar",
-    "quantidade": 11,
-    "apoio": 6882711347.84,
+    "quantidade": 13,
+    "apoio": 7071973329.7,
     "contratado": 0.0
    },
    {
@@ -1431,6 +1431,21 @@
   {
    "classificacao": "Selecionada",
    "tipo": "Grandes e Médias",
+   "uf": "GO",
+   "municipio": "Anápolis",
+   "proponente": "Prefeitura de Anápolis",
+   "empreendimento": "Construção de terminais de integração e requalificação de Corredores",
+   "apoio": 174261981.86,
+   "valorContratado": 0.0,
+   "migrado": false,
+   "pctMigrado": null,
+   "situacao": "Em ação preparatória",
+   "situacaoExecucao": "Em contratação",
+   "grupo": "A contratar"
+  },
+  {
+   "classificacao": "Selecionada",
+   "tipo": "Grandes e Médias",
    "uf": "RN",
    "municipio": "Natal",
    "proponente": "Prefeitura de Natal",
@@ -2252,6 +2267,21 @@
    "situacao": "Contratada",
    "situacaoExecucao": "Em execução",
    "grupo": "Contratados"
+  },
+  {
+   "classificacao": "Selecionada",
+   "tipo": "Grandes e Médias",
+   "uf": "PR",
+   "municipio": "Foz do Iguaçu",
+   "proponente": "Multilog Brasil S/A",
+   "empreendimento": "Marginal de acesso ao novo Porto Seco de Foz do Iguaçu-PR",
+   "apoio": 15000000.0,
+   "valorContratado": 0.0,
+   "migrado": false,
+   "pctMigrado": null,
+   "situacao": "Em ação preparatória",
+   "situacaoExecucao": "Em contratação",
+   "grupo": "A contratar"
   }
  ]
 }
