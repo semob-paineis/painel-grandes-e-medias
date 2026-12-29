@@ -1,22 +1,22 @@
 {
  "meta": {
-  "dataAtualizacao": "16/12/2026",
-  "geradoEm": "2026-12-16T16:28:40-03:00",
-  "origem": "projeto_grandes_e_medias_INDICADORES_16122026.xlsx",
+  "dataAtualizacao": "29/12/2026",
+  "geradoEm": "2026-12-29T09:23:15-03:00",
+  "origem": "projeto_grandes_e_medias_INDICADORES_29122026.xlsx",
   "escopo": {
    "tiposNoEscopo": [
     "Grandes e Médias",
     "Governadores",
     "Migrado Novo PAC"
    ],
-   "registrosTotais": 639,
-   "registrosNoEscopo": 171
+   "registrosTotais": 650,
+   "registrosNoEscopo": 172
   },
   "conferencia": {
    "propostasContratadas": 124,
    "valorContratado": 19623237650.17,
-   "propostasSelecionadas": 142,
-   "valorSelecionado": 28177891618.49
+   "propostasSelecionadas": 144,
+   "valorSelecionado": 28367153600.35
   },
   "opcoes": {
    "cenarios": [
@@ -121,24 +121,24 @@
    },
    "vinculosReligados": [],
    "totais": {
-    "veiculos": 60.0,
-    "projetos": 41.0,
+    "patios": 2.0,
     "corredorKm": 931.12,
     "cco": 12.0,
-    "outrasOAE": 89.0,
+    "cicloKm": 241.61,
+    "extProjetadaKm": 325.58,
+    "viarioKm": 11.1,
+    "projetos": 41.0,
     "viadutos": 37.0,
     "trilhosKm": 179.03,
-    "cicloKm": 241.61,
-    "viarioKm": 11.1,
     "abrigos": 2501.0,
-    "patios": 2.0,
-    "oae": 143.0,
     "estacoes": 389.0,
-    "passarelas": 57.0,
-    "extProjetadaKm": 325.58,
-    "its": 230.0,
+    "terminais": 141.0,
     "pontes": 17.0,
-    "terminais": 141.0
+    "outrasOAE": 89.0,
+    "its": 230.0,
+    "oae": 143.0,
+    "veiculos": 60.0,
+    "passarelas": 57.0
    },
    "dicionario": [
     {
@@ -254,8 +254,10 @@
    "levantamentoIncompleto": "Indicadores de obra ainda não levantados por completo"
   },
   "qualidade": {
-   "registrosComAlerta": 0,
-   "porTipo": {}
+   "registrosComAlerta": 1,
+   "porTipo": {
+    "semModo": 1
+   }
   },
   "textos": {
    "tituloPainel": "Painel de Monitoramento — Grandes e Médias Cidades",
@@ -6182,9 +6184,9 @@
    "categoria": "Obras",
    "modo": "Corredores de Ônibus",
    "item": "Corredor de ônibus",
-   "situacao": "Habilitada",
-   "etapa": "habilitada",
-   "execucao": "Avaliação",
+   "situacao": "Em ação preparatória",
+   "etapa": "aContratar",
+   "execucao": "Em contratação",
    "apoio": 174261981.86,
    "contrapartida": 9171683.26,
    "valorContratado": 0.0,
@@ -6195,7 +6197,7 @@
    "quantidade": 22.0,
    "anoPortaria": 2026,
    "rotuloAno": "2026",
-   "portaria": "nº 91, de 27 de janeiro de 2026",
+   "portaria": "nº 91, de 27 de janeiro de 2026 / nº 1.818, de 23 de dezembro de 2026",
    "dataAssinatura": null,
    "observacoes": null,
    "noEscopo": true,
@@ -11478,24 +11480,24 @@
    "tipoProponente": "Município",
    "agente": "CAIXA",
    "fonte": "FIN",
-   "empreendimento": "Euro 6 (50)",
+   "empreendimento": "Euro 6 (268)",
    "categoria": "Equipamentos",
    "modo": null,
    "item": "Euro 6",
-   "situacao": "Habilitada",
-   "etapa": "habilitada",
-   "execucao": "Avaliação",
+   "situacao": "Em ação preparatória",
+   "etapa": "aContratar",
+   "execucao": "Em contratação",
    "apoio": 187095698.47,
    "contrapartida": 9847142.03,
    "valorContratado": 0.0,
    "valorLiberado": 0.0,
    "km": 0.0,
-   "unidades": 50.0,
+   "unidades": 268.0,
    "unidadeOriginal": "unid",
-   "quantidade": 50.0,
+   "quantidade": 268.0,
    "anoPortaria": 2026,
    "rotuloAno": "2026",
-   "portaria": "nº 90, de 27 de janeiro de 2026",
+   "portaria": "nº 90, de 27 de janeiro de 2026 / nº 1.762, de 16 de dezembro de 2026",
    "dataAssinatura": null,
    "observacoes": null,
    "noEscopo": false,
@@ -24739,6 +24741,300 @@
   },
   {
    "id": 546,
+   "proposta": "1032026",
+   "anoProposta": 2026,
+   "contrato": null,
+   "tipo": "Refrota Privado",
+   "programa": "Novo PAC",
+   "uf": "ES",
+   "regiao": "Sudeste",
+   "municipio": "Serra",
+   "proponente": "Serramar Transporte Coletivo Ltda.",
+   "tipoProponente": "Privado",
+   "agente": "Banco Mercedes-Benz do Brasil S/A",
+   "fonte": "FIN",
+   "empreendimento": "Euro 6 (25)",
+   "categoria": "Equipamentos",
+   "modo": null,
+   "item": "Euro 6",
+   "situacao": "Em ação preparatória",
+   "etapa": "aContratar",
+   "execucao": "Em contratação",
+   "apoio": 19000000.0,
+   "contrapartida": 1000000.0,
+   "valorContratado": 0.0,
+   "valorLiberado": 0.0,
+   "km": 0.0,
+   "unidades": 25.0,
+   "unidadeOriginal": "unid",
+   "quantidade": 25.0,
+   "anoPortaria": 2026,
+   "rotuloAno": "2026",
+   "portaria": "nº 1.760, de 16 de dezembro de 2026",
+   "dataAssinatura": null,
+   "observacoes": "Não possui resolução CGPAC - Não entrou no balanço de 10/2026",
+   "noEscopo": false,
+   "migrado": false,
+   "entregas": null,
+   "alertas": [
+    "semModo"
+   ],
+   "tipologia": "Terminais e sistemas"
+  },
+  {
+   "id": 547,
+   "proposta": "1042026",
+   "anoProposta": 2026,
+   "contrato": null,
+   "tipo": "Refrota Privado",
+   "programa": "Novo PAC",
+   "uf": "ES",
+   "regiao": "Sudeste",
+   "municipio": "Vila Velha",
+   "proponente": "Viação Praia Sol Ltda.",
+   "tipoProponente": "Privado",
+   "agente": "Banco Mercedes-Benz do Brasil S/A",
+   "fonte": "FIN",
+   "empreendimento": "Euro 6 (34)",
+   "categoria": "Equipamentos",
+   "modo": null,
+   "item": "Euro 6",
+   "situacao": "Em ação preparatória",
+   "etapa": "aContratar",
+   "execucao": "Em contratação",
+   "apoio": 30400000.0,
+   "contrapartida": 1600000.0,
+   "valorContratado": 0.0,
+   "valorLiberado": 0.0,
+   "km": 0.0,
+   "unidades": 34.0,
+   "unidadeOriginal": "unid",
+   "quantidade": 34.0,
+   "anoPortaria": 2026,
+   "rotuloAno": "2026",
+   "portaria": "nº 1.761, de 16 de dezembro de 2026",
+   "dataAssinatura": null,
+   "observacoes": "Não possui resolução CGPAC - Não entrou no balanço de 10/2026",
+   "noEscopo": false,
+   "migrado": false,
+   "entregas": null,
+   "alertas": [
+    "semModo"
+   ],
+   "tipologia": "Terminais e sistemas"
+  },
+  {
+   "id": 548,
+   "proposta": "105/2026",
+   "anoProposta": 2026,
+   "contrato": null,
+   "tipo": "Refrota Privado",
+   "programa": "Novo PAC",
+   "uf": "PR",
+   "regiao": "Sul",
+   "municipio": "Almirante Tamandaré e Curitiba",
+   "proponente": "Auto Viação Antonina Ltda",
+   "tipoProponente": "Privado",
+   "agente": "Banco Mercedes Benz do Brasil S/A",
+   "fonte": "FIN",
+   "empreendimento": "Euro 6 (6)",
+   "categoria": "Equipamentos",
+   "modo": null,
+   "item": "Euro 6",
+   "situacao": "Em ação preparatória",
+   "etapa": "aContratar",
+   "execucao": "Em contratação",
+   "apoio": 7406148.65,
+   "contrapartida": 389797.3,
+   "valorContratado": 0.0,
+   "valorLiberado": 0.0,
+   "km": 0.0,
+   "unidades": 6.0,
+   "unidadeOriginal": "unid",
+   "quantidade": 6.0,
+   "anoPortaria": 2026,
+   "rotuloAno": "2026",
+   "portaria": "Nº 1.726, DE 14 DE DEZEMBRO DE 2026",
+   "dataAssinatura": null,
+   "observacoes": "Não possui resolução CGPAC - Não entrou no balanço de 10/2026",
+   "noEscopo": false,
+   "migrado": false,
+   "entregas": null,
+   "alertas": [
+    "semModo"
+   ],
+   "tipologia": "Terminais e sistemas"
+  },
+  {
+   "id": 549,
+   "proposta": "106/2026",
+   "anoProposta": 2026,
+   "contrato": null,
+   "tipo": "Refrota Privado",
+   "programa": "Novo PAC",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "municipio": "Itapecerica da Serra e São Paulo",
+   "proponente": "Viação Miracatiba Ltda",
+   "tipoProponente": "Privado",
+   "agente": "Banco Mercedes Benz do Brasil S/A",
+   "fonte": "FIN",
+   "empreendimento": "Euro 6 (30)",
+   "categoria": "Equipamentos",
+   "modo": null,
+   "item": "Euro 6",
+   "situacao": "Em ação preparatória",
+   "etapa": "aContratar",
+   "execucao": "Em contratação",
+   "apoio": 28500000.0,
+   "contrapartida": 1500000.0,
+   "valorContratado": 0.0,
+   "valorLiberado": 0.0,
+   "km": 0.0,
+   "unidades": 30.0,
+   "unidadeOriginal": "unid",
+   "quantidade": 30.0,
+   "anoPortaria": 2026,
+   "rotuloAno": "2026",
+   "portaria": "Nº 1.775, DE 17 DE DEZEMBRO DE 2026",
+   "dataAssinatura": null,
+   "observacoes": "Não possui resolução CGPAC - Não entrou no balanço de 10/2026",
+   "noEscopo": false,
+   "migrado": false,
+   "entregas": null,
+   "alertas": [
+    "semModo"
+   ],
+   "tipologia": "Terminais e sistemas"
+  },
+  {
+   "id": 550,
+   "proposta": "107/2026",
+   "anoProposta": 2026,
+   "contrato": null,
+   "tipo": "Refrota Privado",
+   "programa": "Novo PAC",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "municipio": "Nova Santa Rita",
+   "proponente": "Fátima Transportes e Turismo Ltda",
+   "tipoProponente": "Privado",
+   "agente": "Banco Mercedes Benz do Brasil S/A",
+   "fonte": "FIN",
+   "empreendimento": "Euro 6 (5)",
+   "categoria": "Equipamentos",
+   "modo": null,
+   "item": "Euro 6",
+   "situacao": "Em ação preparatória",
+   "etapa": "aContratar",
+   "execucao": "Em contratação",
+   "apoio": 3252325.0,
+   "contrapartida": 171175.0,
+   "valorContratado": 0.0,
+   "valorLiberado": 0.0,
+   "km": 0.0,
+   "unidades": 5.0,
+   "unidadeOriginal": "unid",
+   "quantidade": 5.0,
+   "anoPortaria": 2026,
+   "rotuloAno": "2026",
+   "portaria": "Nº 1.777, DE 17 DE DEZEMBRO DE 2026",
+   "dataAssinatura": null,
+   "observacoes": "Não possui resolução CGPAC - Não entrou no balanço de 10/2026",
+   "noEscopo": false,
+   "migrado": false,
+   "entregas": null,
+   "alertas": [
+    "semModo"
+   ],
+   "tipologia": "Terminais e sistemas"
+  },
+  {
+   "id": 551,
+   "proposta": "109/2026",
+   "anoProposta": 2026,
+   "contrato": null,
+   "tipo": "Refrota Privado",
+   "programa": "Novo PAC",
+   "uf": "ES",
+   "regiao": "Sudeste",
+   "municipio": "Vila Velha, Serra, Vitória, Cariacica e Guarapari",
+   "proponente": "Vereda Transporte Ltda",
+   "tipoProponente": "Privado",
+   "agente": "Banco Mercedes Benz do Brasil S/A",
+   "fonte": "FIN",
+   "empreendimento": "Euro 6 (14)",
+   "categoria": "Equipamentos",
+   "modo": null,
+   "item": "Euro 6",
+   "situacao": "Em ação preparatória",
+   "etapa": "aContratar",
+   "execucao": "Em contratação",
+   "apoio": 10640000.0,
+   "contrapartida": 560000.0,
+   "valorContratado": 0.0,
+   "valorLiberado": 0.0,
+   "km": 0.0,
+   "unidades": 14.0,
+   "unidadeOriginal": "unid",
+   "quantidade": 14.0,
+   "anoPortaria": 2026,
+   "rotuloAno": "2026",
+   "portaria": "nº 1.815, de 23 de dezembro de 2026",
+   "dataAssinatura": null,
+   "observacoes": "Não possui resolução CGPAC - Não entrou no balanço de 10/2026",
+   "noEscopo": false,
+   "migrado": false,
+   "entregas": null,
+   "alertas": [
+    "semModo"
+   ],
+   "tipologia": "Terminais e sistemas"
+  },
+  {
+   "id": 552,
+   "proposta": "108/2026",
+   "anoProposta": 2026,
+   "contrato": null,
+   "tipo": "Refrota Privado",
+   "programa": "Novo PAC",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "municipio": "Rio de Janeiro",
+   "proponente": "Rodoviária A Matias Ltda",
+   "tipoProponente": "Privado",
+   "agente": "Banco Mercedes Benz do Brasil S/A",
+   "fonte": "FIN",
+   "empreendimento": "Euro 6 (44)",
+   "categoria": "Equipamentos",
+   "modo": null,
+   "item": "Euro 6",
+   "situacao": "Em ação preparatória",
+   "etapa": "aContratar",
+   "execucao": "Em contratação",
+   "apoio": 41800000.0,
+   "contrapartida": 2200000.0,
+   "valorContratado": 0.0,
+   "valorLiberado": 0.0,
+   "km": 0.0,
+   "unidades": 44.0,
+   "unidadeOriginal": "unid",
+   "quantidade": 44.0,
+   "anoPortaria": 2026,
+   "rotuloAno": "2026",
+   "portaria": "nº 1.816, de 23 de dezembro de 2026",
+   "dataAssinatura": null,
+   "observacoes": "Não possui resolução CGPAC - Não entrou no balanço de 10/2026",
+   "noEscopo": false,
+   "migrado": false,
+   "entregas": null,
+   "alertas": [
+    "semModo"
+   ],
+   "tipologia": "Terminais e sistemas"
+  },
+  {
+   "id": 553,
    "proposta": 42123974,
    "anoProposta": null,
    "contrato": "042123974",
@@ -24798,7 +25094,7 @@
    "idGoverna": "473"
   },
   {
-   "id": 547,
+   "id": 554,
    "proposta": 692564,
    "anoProposta": null,
    "contrato": "043982554",
@@ -24858,7 +25154,7 @@
    "idGoverna": "488"
   },
   {
-   "id": 548,
+   "id": 555,
    "proposta": 43847494,
    "anoProposta": null,
    "contrato": "043847494",
@@ -24918,7 +25214,7 @@
    "idGoverna": "482"
   },
   {
-   "id": 549,
+   "id": 556,
    "proposta": 43653477,
    "anoProposta": null,
    "contrato": "043653477",
@@ -24978,7 +25274,7 @@
    "idGoverna": "479"
   },
   {
-   "id": 550,
+   "id": 557,
    "proposta": 42574827,
    "anoProposta": null,
    "contrato": "042574827",
@@ -25038,7 +25334,7 @@
    "idGoverna": "476"
   },
   {
-   "id": 551,
+   "id": 558,
    "proposta": 43653363,
    "anoProposta": null,
    "contrato": "679291",
@@ -25098,7 +25394,7 @@
    "idGoverna": "480"
   },
   {
-   "id": 552,
+   "id": 559,
    "proposta": 39847548,
    "anoProposta": null,
    "contrato": "680540",
@@ -25158,7 +25454,7 @@
    "idGoverna": "467"
   },
   {
-   "id": 553,
+   "id": 560,
    "proposta": 40209767,
    "anoProposta": null,
    "contrato": "040209767",
@@ -25218,7 +25514,7 @@
    "idGoverna": "470"
   },
   {
-   "id": 554,
+   "id": 561,
    "proposta": 43653582,
    "anoProposta": null,
    "contrato": "043653582",
@@ -25278,7 +25574,7 @@
    "idGoverna": "481"
   },
   {
-   "id": 555,
+   "id": 562,
    "proposta": 40974880,
    "anoProposta": null,
    "contrato": "040974880",
@@ -25341,7 +25637,7 @@
    "idGoverna": "472"
   },
   {
-   "id": 556,
+   "id": 563,
    "proposta": 44035597,
    "anoProposta": null,
    "contrato": "044035597",
@@ -25401,7 +25697,7 @@
    "idGoverna": "487"
   },
   {
-   "id": 557,
+   "id": 564,
    "proposta": 44042970,
    "anoProposta": null,
    "contrato": "044042970",
@@ -25461,7 +25757,7 @@
    "idGoverna": "486"
   },
   {
-   "id": 558,
+   "id": 565,
    "proposta": 39625769,
    "anoProposta": null,
    "contrato": "043857950",
@@ -25521,7 +25817,7 @@
    "idGoverna": "3040"
   },
   {
-   "id": 559,
+   "id": 566,
    "proposta": 41536600,
    "anoProposta": null,
    "contrato": "043509984",
@@ -25581,7 +25877,7 @@
    "idGoverna": "3049"
   },
   {
-   "id": 560,
+   "id": 567,
    "proposta": 39856088,
    "anoProposta": null,
    "contrato": "041099727",
@@ -25641,7 +25937,7 @@
    "idGoverna": "3039"
   },
   {
-   "id": 561,
+   "id": 568,
    "proposta": 41052066,
    "anoProposta": null,
    "contrato": "043919426",
@@ -25701,7 +25997,7 @@
    "idGoverna": "3041"
   },
   {
-   "id": 562,
+   "id": 569,
    "proposta": 41170404,
    "anoProposta": null,
    "contrato": "043799023",
@@ -25761,7 +26057,7 @@
    "idGoverna": "3043"
   },
   {
-   "id": 563,
+   "id": 570,
    "proposta": 680974,
    "anoProposta": null,
    "contrato": "042736769",
@@ -25824,7 +26120,7 @@
    "idGoverna": "4671"
   },
   {
-   "id": 564,
+   "id": 571,
    "proposta": 40847025,
    "anoProposta": null,
    "contrato": "044038998",
@@ -25884,7 +26180,7 @@
    "idGoverna": "3047"
   },
   {
-   "id": 565,
+   "id": 572,
    "proposta": 41119322,
    "anoProposta": null,
    "contrato": "044209252",
@@ -25944,7 +26240,7 @@
    "idGoverna": "3056"
   },
   {
-   "id": 566,
+   "id": 573,
    "proposta": 39665255,
    "anoProposta": null,
    "contrato": "044261130",
@@ -26004,7 +26300,7 @@
    "idGoverna": "3044"
   },
   {
-   "id": 567,
+   "id": 574,
    "proposta": 409099,
    "anoProposta": null,
    "contrato": "678533",
@@ -26044,7 +26340,7 @@
    "tipologia": "Metrô e trens"
   },
   {
-   "id": 568,
+   "id": 575,
    "proposta": 44016375,
    "anoProposta": null,
    "contrato": "047515286",
@@ -26104,7 +26400,7 @@
    "idGoverna": "3045"
   },
   {
-   "id": 569,
+   "id": 576,
    "proposta": 44334524,
    "anoProposta": null,
    "contrato": 47055871,
@@ -26164,7 +26460,7 @@
    "idGoverna": "3048"
   },
   {
-   "id": 570,
+   "id": 577,
    "proposta": 5315722,
    "anoProposta": null,
    "contrato": "5315722",
@@ -26224,7 +26520,7 @@
    "idGoverna": "120996, 120995, 3055, 471"
   },
   {
-   "id": 571,
+   "id": 578,
    "proposta": 39462569,
    "anoProposta": null,
    "contrato": "040330944",
@@ -26284,7 +26580,7 @@
    "idGoverna": "3050"
   },
   {
-   "id": 572,
+   "id": 579,
    "proposta": 39462904,
    "anoProposta": null,
    "contrato": 41694292,
@@ -26344,7 +26640,7 @@
    "idGoverna": "3053"
   },
   {
-   "id": 573,
+   "id": 580,
    "proposta": 41065483,
    "anoProposta": null,
    "contrato": 42688734,
@@ -26404,7 +26700,7 @@
    "idGoverna": "3042"
   },
   {
-   "id": 574,
+   "id": 581,
    "proposta": 39764138,
    "anoProposta": null,
    "contrato": 45966109,
@@ -26464,7 +26760,7 @@
    "idGoverna": "3070"
   },
   {
-   "id": 575,
+   "id": 582,
    "proposta": 41239033,
    "anoProposta": null,
    "contrato": "043355785",
@@ -26524,7 +26820,7 @@
    "idGoverna": "3052"
   },
   {
-   "id": 576,
+   "id": 583,
    "proposta": 41065598,
    "anoProposta": null,
    "contrato": "042689426",
@@ -26584,7 +26880,7 @@
    "idGoverna": "3066"
   },
   {
-   "id": 577,
+   "id": 584,
    "proposta": 39612560,
    "anoProposta": null,
    "contrato": "042796837",
@@ -26644,7 +26940,7 @@
    "idGoverna": "3046"
   },
   {
-   "id": 578,
+   "id": 585,
    "proposta": 44746791,
    "anoProposta": null,
    "contrato": "045896334",
@@ -26704,7 +27000,7 @@
    "idGoverna": "3054"
   },
   {
-   "id": 579,
+   "id": 586,
    "proposta": 41122162,
    "anoProposta": null,
    "contrato": "043380144",
@@ -26764,7 +27060,7 @@
    "idGoverna": "3051"
   },
   {
-   "id": 580,
+   "id": 587,
    "proposta": 54545763,
    "anoProposta": null,
    "contrato": "061032434",
@@ -26824,7 +27120,7 @@
    "idGoverna": "4672"
   },
   {
-   "id": 581,
+   "id": 588,
    "proposta": 39624627,
    "anoProposta": null,
    "contrato": "043782408",
@@ -26884,7 +27180,7 @@
    "idGoverna": "3059"
   },
   {
-   "id": 582,
+   "id": 589,
    "proposta": 51798673,
    "anoProposta": null,
    "contrato": "054047578",
@@ -26944,7 +27240,7 @@
    "idGoverna": "4673"
   },
   {
-   "id": 583,
+   "id": 590,
    "proposta": 44391961,
    "anoProposta": null,
    "contrato": "047012534",
@@ -27004,7 +27300,7 @@
    "idGoverna": "3068"
   },
   {
-   "id": 584,
+   "id": 591,
    "proposta": "425220212/2021",
    "anoProposta": 2021,
    "contrato": "061530620",
@@ -27046,7 +27342,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 585,
+   "id": 592,
    "proposta": "389520301/2019",
    "anoProposta": 2019,
    "contrato": "062298476",
@@ -27088,7 +27384,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 586,
+   "id": 593,
    "proposta": "424521211/2021",
    "anoProposta": 2021,
    "contrato": "062112665",
@@ -27130,7 +27426,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 587,
+   "id": 594,
    "proposta": "428123006/2022",
    "anoProposta": 2022,
    "contrato": "062299055",
@@ -27172,7 +27468,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 588,
+   "id": 595,
    "proposta": "430520711/2022",
    "anoProposta": 2022,
    "contrato": "062658190",
@@ -27214,7 +27510,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 589,
+   "id": 596,
    "proposta": "426720703/2022",
    "anoProposta": 2022,
    "contrato": "062657958",
@@ -27256,7 +27552,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 590,
+   "id": 597,
    "proposta": "419721111/2021",
    "anoProposta": 2021,
    "contrato": "062471888",
@@ -27298,7 +27594,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 591,
+   "id": 598,
    "proposta": "430022109/2022",
    "anoProposta": 2022,
    "contrato": "062412065",
@@ -27340,7 +27636,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 592,
+   "id": 599,
    "proposta": "4263242402/2022",
    "anoProposta": 2022,
    "contrato": "062459613",
@@ -27382,7 +27678,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 593,
+   "id": 600,
    "proposta": "420922909/2021",
    "anoProposta": 2023,
    "contrato": "062299273",
@@ -27424,7 +27720,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 594,
+   "id": 601,
    "proposta": "426823003/2022",
    "anoProposta": 2022,
    "contrato": "062769812",
@@ -27466,7 +27762,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 595,
+   "id": 602,
    "proposta": "434722804/2023",
    "anoProposta": 2023,
    "contrato": "062689815",
@@ -27508,7 +27804,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 596,
+   "id": 603,
    "proposta": "433521603/2023",
    "anoProposta": 2023,
    "contrato": "063407303",
@@ -27550,7 +27846,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 597,
+   "id": 604,
    "proposta": "427923005/2022",
    "anoProposta": 2022,
    "contrato": "062715112",
@@ -27592,7 +27888,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 598,
+   "id": 605,
    "proposta": "439022011/2023",
    "anoProposta": 2023,
    "contrato": "063309870",
@@ -27634,7 +27930,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 599,
+   "id": 606,
    "proposta": "438422010/2023",
    "anoProposta": 2023,
    "contrato": "064447135",
@@ -27676,7 +27972,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 600,
+   "id": 607,
    "proposta": "436221707/2023",
    "anoProposta": 2023,
    "contrato": "064465228",
@@ -27718,7 +28014,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 601,
+   "id": 608,
    "proposta": "436821309/2023",
    "anoProposta": 2023,
    "contrato": null,
@@ -27760,7 +28056,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 602,
+   "id": 609,
    "proposta": "436120507/2023",
    "anoProposta": 2023,
    "contrato": null,
@@ -27802,7 +28098,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 603,
+   "id": 610,
    "proposta": "437920309/2023",
    "anoProposta": 2023,
    "contrato": "064782351",
@@ -27844,7 +28140,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 604,
+   "id": 611,
    "proposta": "437520410/2023",
    "anoProposta": 2023,
    "contrato": "064572743",
@@ -27886,7 +28182,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 605,
+   "id": 612,
    "proposta": "440120811/2024",
    "anoProposta": 2024,
    "contrato": "064733658",
@@ -27928,7 +28224,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 606,
+   "id": 613,
    "proposta": "44122450302/2025",
    "anoProposta": 2025,
    "contrato": null,
@@ -27970,7 +28266,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 607,
+   "id": 614,
    "proposta": "442422504/2025",
    "anoProposta": 2025,
    "contrato": null,
@@ -28012,7 +28308,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 608,
+   "id": 615,
    "proposta": "447522107/2025",
    "anoProposta": 2025,
    "contrato": null,
@@ -28054,7 +28350,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 609,
+   "id": 616,
    "proposta": "435922807/2023",
    "anoProposta": 2023,
    "contrato": null,
@@ -28096,7 +28392,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 610,
+   "id": 617,
    "proposta": "448322208/2025",
    "anoProposta": 2025,
    "contrato": null,
@@ -28138,7 +28434,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 611,
+   "id": 618,
    "proposta": "447720208/2025",
    "anoProposta": 2025,
    "contrato": null,
@@ -28180,7 +28476,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 612,
+   "id": 619,
    "proposta": "439920110/2024",
    "anoProposta": 2024,
    "contrato": null,
@@ -28222,7 +28518,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 613,
+   "id": 620,
    "proposta": "445421605/2025",
    "anoProposta": 2025,
    "contrato": null,
@@ -28264,7 +28560,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 614,
+   "id": 621,
    "proposta": "444322504/2025",
    "anoProposta": 2025,
    "contrato": null,
@@ -28306,7 +28602,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 615,
+   "id": 622,
    "proposta": "438520902/2024",
    "anoProposta": 2024,
    "contrato": null,
@@ -28348,7 +28644,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 616,
+   "id": 623,
    "proposta": "448821601/2026",
    "anoProposta": 2026,
    "contrato": null,
@@ -28390,7 +28686,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 617,
+   "id": 624,
    "proposta": "441821102/2025",
    "anoProposta": 2025,
    "contrato": null,
@@ -28432,7 +28728,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 618,
+   "id": 625,
    "proposta": "444621305/2025",
    "anoProposta": 2025,
    "contrato": null,
@@ -28474,7 +28770,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 619,
+   "id": 626,
    "proposta": "4476231009/2025",
    "anoProposta": 2025,
    "contrato": null,
@@ -28516,7 +28812,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 620,
+   "id": 627,
    "proposta": "445220305/2025",
    "anoProposta": 2025,
    "contrato": null,
@@ -28558,7 +28854,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 621,
+   "id": 628,
    "proposta": "445320505/2025",
    "anoProposta": 2025,
    "contrato": null,
@@ -28600,7 +28896,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 622,
+   "id": 629,
    "proposta": "445020305/2025",
    "anoProposta": 2025,
    "contrato": null,
@@ -28642,7 +28938,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 623,
+   "id": 630,
    "proposta": "445122008/2025",
    "anoProposta": 2025,
    "contrato": null,
@@ -28684,7 +28980,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 624,
+   "id": 631,
    "proposta": "4494242710/2025",
    "anoProposta": 2025,
    "contrato": null,
@@ -28726,7 +29022,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 625,
+   "id": 632,
    "proposta": "444021604/2025",
    "anoProposta": 2025,
    "contrato": null,
@@ -28768,7 +29064,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 626,
+   "id": 633,
    "proposta": "453621202/2026",
    "anoProposta": 2026,
    "contrato": null,
@@ -28810,7 +29106,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 627,
+   "id": 634,
    "proposta": "453721302/2026",
    "anoProposta": 2026,
    "contrato": null,
@@ -28852,7 +29148,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 628,
+   "id": 635,
    "proposta": "454720603/2026",
    "anoProposta": 2026,
    "contrato": null,
@@ -28894,7 +29190,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 629,
+   "id": 636,
    "proposta": "450320112/2025",
    "anoProposta": 2025,
    "contrato": null,
@@ -28936,7 +29232,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 630,
+   "id": 637,
    "proposta": "455620104/2026",
    "anoProposta": 2026,
    "contrato": null,
@@ -28978,7 +29274,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 631,
+   "id": 638,
    "proposta": "4460233005/2025",
    "anoProposta": 2025,
    "contrato": null,
@@ -29020,7 +29316,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 632,
+   "id": 639,
    "proposta": "4484241009/2025",
    "anoProposta": 2025,
    "contrato": null,
@@ -29062,7 +29358,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 633,
+   "id": 640,
    "proposta": "444823004/2025",
    "anoProposta": 2025,
    "contrato": null,
@@ -29104,7 +29400,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 634,
+   "id": 641,
    "proposta": "451422711/2025",
    "anoProposta": 2025,
    "contrato": null,
@@ -29146,7 +29442,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 635,
+   "id": 642,
    "proposta": "452521912/2025",
    "anoProposta": 2025,
    "contrato": null,
@@ -29188,7 +29484,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 636,
+   "id": 643,
    "proposta": "452923001/2026",
    "anoProposta": 2026,
    "contrato": null,
@@ -29230,7 +29526,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 637,
+   "id": 644,
    "proposta": "453121706/2026",
    "anoProposta": 2026,
    "contrato": null,
@@ -29272,7 +29568,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 638,
+   "id": 645,
    "proposta": "458622606/2026",
    "anoProposta": 2026,
    "contrato": null,
@@ -29314,7 +29610,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 639,
+   "id": 646,
    "proposta": "4576231706/2026",
    "anoProposta": 2026,
    "contrato": null,
@@ -29356,7 +29652,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 640,
+   "id": 647,
    "proposta": "458522606/2026",
    "anoProposta": 2026,
    "contrato": null,
@@ -29398,7 +29694,7 @@
    "tipologia": "Terminais e sistemas"
   },
   {
-   "id": 641,
+   "id": 648,
    "proposta": "456822205/2026",
    "anoProposta": 2026,
    "contrato": null,
@@ -29429,6 +29725,174 @@
    "anoPortaria": 2026,
    "rotuloAno": "2026",
    "portaria": "nº 1.684, de 9 de dezembro de 2026",
+   "dataAssinatura": null,
+   "observacoes": null,
+   "noEscopo": false,
+   "migrado": false,
+   "entregas": null,
+   "alertas": [
+    "semModo"
+   ],
+   "tipologia": "Terminais e sistemas"
+  },
+  {
+   "id": 649,
+   "proposta": "455121004/2026",
+   "anoProposta": 2026,
+   "contrato": null,
+   "tipo": "Avançar Cidades",
+   "programa": "Avançar Cidades",
+   "uf": "MT",
+   "regiao": "Centro-Oeste",
+   "municipio": "Canarana",
+   "proponente": "Prefeitura de Canarana",
+   "tipoProponente": "Município",
+   "agente": "CAIXA",
+   "fonte": "FIN",
+   "empreendimento": "Obras de Qualificação Viária do Município de Canarana/MT",
+   "categoria": "Obras",
+   "modo": null,
+   "item": null,
+   "situacao": "Em ação preparatória",
+   "etapa": "aContratar",
+   "execucao": "Em contratação",
+   "apoio": 53850750.0,
+   "contrapartida": 2834250.0,
+   "valorContratado": 0.0,
+   "valorLiberado": 0.0,
+   "km": 0.0,
+   "unidades": 0.0,
+   "unidadeOriginal": null,
+   "quantidade": 0.0,
+   "anoPortaria": 2026,
+   "rotuloAno": "2026",
+   "portaria": "nº 1.747, de 15 de dezembro de 2026",
+   "dataAssinatura": null,
+   "observacoes": null,
+   "noEscopo": false,
+   "migrado": false,
+   "entregas": null,
+   "alertas": [
+    "semModo"
+   ],
+   "tipologia": "Terminais e sistemas"
+  },
+  {
+   "id": 650,
+   "proposta": "80000.005268/2026-14",
+   "anoProposta": 2026,
+   "contrato": null,
+   "tipo": "Grandes e Médias",
+   "programa": "Pró-Transporte",
+   "uf": "PR",
+   "regiao": "Sul",
+   "municipio": "Foz do Iguaçu",
+   "proponente": "Multilog Brasil S/A",
+   "tipoProponente": "Privado",
+   "agente": "BRDE",
+   "fonte": "FIN",
+   "empreendimento": "Marginal de acesso ao novo Porto Seco de Foz do Iguaçu-PR",
+   "categoria": null,
+   "modo": null,
+   "item": null,
+   "situacao": "Em ação preparatória",
+   "etapa": "aContratar",
+   "execucao": "Em contratação",
+   "apoio": 15000000.0,
+   "contrapartida": 875000.0,
+   "valorContratado": 0.0,
+   "valorLiberado": 0.0,
+   "km": 0.0,
+   "unidades": 0.0,
+   "unidadeOriginal": null,
+   "quantidade": 0.0,
+   "anoPortaria": 2026,
+   "rotuloAno": "2026",
+   "portaria": "nº 1.743, de 15 de dezembro de 2026",
+   "dataAssinatura": null,
+   "observacoes": null,
+   "noEscopo": true,
+   "migrado": false,
+   "entregas": null,
+   "alertas": [
+    "semModo"
+   ],
+   "tipologia": "Terminais e sistemas"
+  },
+  {
+   "id": 651,
+   "proposta": "453821607/2026",
+   "anoProposta": 2026,
+   "contrato": null,
+   "tipo": "Avançar Cidades",
+   "programa": "Avançar Cidades",
+   "uf": "RN",
+   "regiao": "Nordeste",
+   "municipio": "Natal",
+   "proponente": "Prefeitura de Natal",
+   "tipoProponente": "Município",
+   "agente": "CAIXA",
+   "fonte": "FIN",
+   "empreendimento": "Qualificação Viária do Município de Natal/RN",
+   "categoria": "Obras",
+   "modo": null,
+   "item": null,
+   "situacao": "Em ação preparatória",
+   "etapa": "aContratar",
+   "execucao": "Em contratação",
+   "apoio": 142500000.0,
+   "contrapartida": 7500000.0,
+   "valorContratado": 0.0,
+   "valorLiberado": 0.0,
+   "km": 0.0,
+   "unidades": 0.0,
+   "unidadeOriginal": null,
+   "quantidade": 0.0,
+   "anoPortaria": 2026,
+   "rotuloAno": "2026",
+   "portaria": "nº 1.763, de 16 de dezembro de 2026",
+   "dataAssinatura": null,
+   "observacoes": null,
+   "noEscopo": false,
+   "migrado": false,
+   "entregas": null,
+   "alertas": [
+    "semModo"
+   ],
+   "tipologia": "Terminais e sistemas"
+  },
+  {
+   "id": 652,
+   "proposta": "45741230405/2026",
+   "anoProposta": 2026,
+   "contrato": null,
+   "tipo": "Avançar Cidades",
+   "programa": "Avançar Cidades",
+   "uf": "GO",
+   "regiao": "Centro-Oeste",
+   "municipio": "Águas Lindas de Goiás",
+   "proponente": "Prefeitura de Águas Lindas de Goiás",
+   "tipoProponente": "Município",
+   "agente": "CAIXA",
+   "fonte": "FIN",
+   "empreendimento": "Qualificação Viária do Município de Águas Lindas de Goiás/GO",
+   "categoria": "Obras",
+   "modo": null,
+   "item": null,
+   "situacao": "Em ação preparatória",
+   "etapa": "aContratar",
+   "execucao": "Em contratação",
+   "apoio": 212274027.94,
+   "contrapartida": 0.0,
+   "valorContratado": 0.0,
+   "valorLiberado": 0.0,
+   "km": 0.0,
+   "unidades": 0.0,
+   "unidadeOriginal": null,
+   "quantidade": 0.0,
+   "anoPortaria": 2026,
+   "rotuloAno": "2026",
+   "portaria": "nº 1.817, de 23 de dezembro de 2026",
    "dataAssinatura": null,
    "observacoes": null,
    "noEscopo": false,
